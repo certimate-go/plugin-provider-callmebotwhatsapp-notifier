@@ -1,0 +1,6 @@
+{
+  "plugin.callmebotwhatsapp.name": "CallMeBot WhatsApp",
+  "plugin.callmebotwhatsapp.description": "Send WhatsApp messages through CallMeBot.",
+  "plugin.callmebotwhatsapp.access.phone": "Phone number with country code",
+  "plugin.callmebotwhatsapp.access.apiKey": "API key"
+}

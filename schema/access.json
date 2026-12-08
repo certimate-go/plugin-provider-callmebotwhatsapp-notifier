@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "callmebotwhatsapp",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "phone",
+        "valueType": "text",
+        "labelKey": "plugin.callmebotwhatsapp.access.phone",
+        "required": true
+      },
+      {
+        "name": "apiKey",
+        "valueType": "secret",
+        "labelKey": "plugin.callmebotwhatsapp.access.apiKey",
+        "required": true,
+        "secret": true
+      }
+    ]
+  }
+}

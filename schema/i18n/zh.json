@@ -1,0 +1,6 @@
+{
+  "plugin.callmebotwhatsapp.name": "CallMeBot WhatsApp",
+  "plugin.callmebotwhatsapp.description": "通过 CallMeBot 发送 WhatsApp 消息。",
+  "plugin.callmebotwhatsapp.access.phone": "带国家或地区代码的手机号",
+  "plugin.callmebotwhatsapp.access.apiKey": "API 密钥"
+}
